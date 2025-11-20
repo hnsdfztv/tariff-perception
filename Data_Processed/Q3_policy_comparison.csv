@@ -1,0 +1,4 @@
+﻿Policy,High_Domestic_%,Mid_Domestic_%,Low_Domestic_%,Total_Cost_Billion,Security_Score,Govt_Spending_Billion
+CHIPS Act Subsidy,25.0,40.0,30.0,959.5,0.29,52.0
+Pure Tariff (25%),15.0,50.0,60.0,1169.375,0.26,-125.625
+Hybrid (Subsidy + Tariff),30.0,55.00000000000001,50.0,1055.5,0.3725,-81.3
